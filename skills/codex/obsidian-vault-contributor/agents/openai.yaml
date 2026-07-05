@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Vault Contributor"
+  short_description: "Contribute to the Obsidian knowledge vault"
+  default_prompt: "Use $obsidian-vault-contributor to add or update notes in the Obsidian vault while following its folder, template, and maintenance rules."
